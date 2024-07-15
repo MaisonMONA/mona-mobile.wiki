@@ -1,3 +1,10 @@
+# Avant de déployer
+1. Suivre la documentation pour déployer l'app (Xcode & Android Studio
+2. Git add , commit et push ses changements
+3. Merger dans dev 
+4. Merger dans main (déploie Github release automatiquement)
+5. Déployer sur Google Play Console et Apple Store Connect
+
 # Google Play Console
 1. (réactiver les lignes demandant les permissions dans `TutorialPage.vue`) si ça a été désactivé
 2. Exécuter `ionic cap build android` à la racine, ce qui va lancer Android Studio (sinon, le lancer manuellement)
