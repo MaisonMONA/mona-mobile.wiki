@@ -18,7 +18,7 @@
 
 # Apple Connect Store
 1. (réactiver les lignes demandant les permissions dans `TutorialPage.vue`) si ça a été désactivé
-2. Exécuter `ionic cap build android` à la racine, ce qui va lancer Xcode
+2. Exécuter `ionic cap build ios` à la racine, ce qui va lancer Xcode
 3. Dans General > Identity , augmenter la version et le build
 4. Dans Product , cliquer sur Archive 
 5. Distribute App
